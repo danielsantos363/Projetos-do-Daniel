@@ -1,0 +1,26 @@
+print ("selecione a operação:");
+print ("1,soma (+)");
+print ("2,subtraçao (-)");
+print("3,multiplicacao (*)");
+print ("4,divisao (/)");
+
+operacao = input ("digite o numero da operacao que deseja: ");
+num1 = float(input("digite o primeiro número: "));
+num2 = float(input("digite o segundo numero: "));
+
+
+if operacao == "1":
+    resultado = num1 + num2
+elif operacao == "2":
+    resultado = num1 - num2
+elif operacao == "3":
+    resultado = num1 * num2
+elif operacao == "4":
+    if num2 != 0:
+        resultado = num1 / num2
+    else:
+        resultado = "erro: divisao por zero!"
+else:
+    resultado = "Operacao Invalida!"
+
+print ("resultado:", resultado)
